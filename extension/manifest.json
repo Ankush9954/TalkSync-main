@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "TalkSync - Real-Time Translation",
+  "version": "1.0.0",
+  "description": "Real-time English ↔ Hindi ↔ Punjabi translation for Zoom, Google Meet, and Teams calls.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://localhost:3001/*",
+    "https://*.onrender.com/*",
+    "https://*.vercel.app/*",
+    "https://*.zoom.us/*",
+    "https://meet.google.com/*",
+    "https://teams.microsoft.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TalkSync Translation",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

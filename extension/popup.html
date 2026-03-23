@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TalkSync</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">TS</div>
+        <span class="logo-text">TalkSync</span>
+      </div>
+      <div id="status-dot" class="status-dot" title="Server status"></div>
+    </div>
+
+    <!-- Language Controls -->
+    <div class="lang-row">
+      <select id="source-lang" class="lang-select">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="pa">Punjabi</option>
+      </select>
+      <button id="swap-btn" class="swap-btn" title="Swap languages">⇌</button>
+      <select id="target-lang" class="lang-select">
+        <option value="hi">Hindi</option>
+        <option value="pa">Punjabi</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+
+    <!-- Mic Controls -->
+    <div class="controls">
+      <button id="mic-btn" class="mic-btn" title="Toggle speech recognition">
+        🎙️ Start Listening
+      </button>
+      <div id="listening-indicator" class="listening-indicator hidden">
+        <span class="pulse-dot"></span> Listening...
+      </div>
+    </div>
+
+    <!-- Interim transcript -->
+    <div id="interim-box" class="interim-box hidden"></div>
+
+    <!-- Text input fallback -->
+    <div class="input-row">
+      <input id="text-input" type="text" class="text-input" placeholder="Or type here..." />
+      <button id="translate-btn" class="translate-btn">→</button>
+    </div>
+
+    <!-- Output -->
+    <div class="output-section">
+      <div class="output-header">
+        <span>Translation</span>
+        <button id="speak-btn" class="speak-btn hidden" title="Play audio">🔊</button>
+      </div>
+      <div id="output-box" class="output-box">
+        <span class="placeholder">Translation will appear here</span>
+      </div>
+    </div>
+
+    <!-- History -->
+    <div class="history-section">
+      <div class="history-header">
+        <span>Recent</span>
+        <button id="clear-btn" class="clear-btn">Clear</button>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </div>
+
+    <!-- Server URL config (collapsible) -->
+    <details class="server-config">
+      <summary class="server-config-toggle">⚙ Server URL</summary>
+      <div class="server-config-body">
+        <input id="server-url-input" type="text" class="text-input" placeholder="http://localhost:3001" />
+        <button id="save-server-url" class="translate-btn" style="margin-top:4px;width:100%;font-size:11px;padding:5px">Save URL</button>
+      </div>
+    </details>
+
+    <!-- Footer -->
+    <div class="footer">
+      <a id="open-dashboard" href="#" class="dashboard-link">Open Dashboard ↗</a>
+      <span id="provider-label" class="provider-label">free</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

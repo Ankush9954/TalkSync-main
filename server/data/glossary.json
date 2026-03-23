@@ -1,0 +1,17 @@
+{
+  "KPI": "Key Performance Indicator",
+  "deadline": "अंतिम तिथि",
+  "sprint": "स्प्रिंट",
+  "standup": "दैनिक बैठक",
+  "deployment": "तैनाती",
+  "milestone": "मील का पत्थर",
+  "escalation": "वृद्धि",
+  "deliverable": "डिलीवरेबल",
+  "stakeholder": "हितधारक",
+  "onboarding": "नामांकन प्रक्रिया",
+  "bandwidth": "क्षमता",
+  "sync": "समन्वय",
+  "scope creep": "कार्य विस्तार",
+  "MVP": "न्यूनतम व्यावहारिक उत्पाद",
+  "client call": "client ki meeting"
+}
